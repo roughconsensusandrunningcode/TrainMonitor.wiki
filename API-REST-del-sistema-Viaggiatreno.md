@@ -22,7 +22,7 @@ Campi principali (gli orari sono espressi in timestamp UNIX con millisecondi e a
       * *tipoTreno* vale 'PG' e *provvedimento* vale 0: treno regolare
       * *tipoTreno* vale 'ST' e *provvedimento* vale 1: treno soppresso (in questo caso l'array *fermate* ha lunghezza 0)
       * *tipoTreno* vale 'PP' oppure 'SI' oppure 'SF' e *provvedimento* vale 0 oppure 2: treno parzialmente soppresso (in questo caso uno o più elementi dell'array *fermate* hanno il campo *actualFermataType* uguale a 3)
-      * *tipoTreno* vale 'DV' e *provvedimento* vale 3: treno deviato
+      * *tipoTreno* vale 'DV' e *provvedimento* vale 3: treno deviato (da approfondire)
    * *fermate*: array, un elemento per ogni fermata, con i seguenti campi principali:
       * *id* e *stazione*: codice e nome della stazione
       * *tipoFermata*: 'P' (stazione di origine), 'A' (stazione di destinazione), 'F' (fermata intermedia)
