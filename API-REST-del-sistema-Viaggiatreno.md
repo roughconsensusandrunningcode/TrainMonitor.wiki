@@ -55,12 +55,12 @@ Gli ID delle stazioni vanno specificati senza il prefisso S e gli 0 iniziali (22
 
 - - -
 
-**Ricavare la stazione di partenza dal numero treno**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/numeroTreno  
-Output: stringa  
+**Ricavare la stazione di partenza dal numero del treno**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/numeroTreno  
+Output: stringa di una o più righe
 esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/4600 restituisce una riga  
-**4600 - ASTI|4600-S00462** (ASTI è il nome della stazione di partenza, S00462 il codice da usare nelle chiamate ad *andamentoTreno* e alle altre API
+**4600 - ASTI|4600-S00462** (4600 è il numero del treno, ASTI è il nome della stazione di partenza, S00462 il codice stazione da usare nelle chiamate ad *andamentoTreno* e alle altre API
 
-Se il numero del treno non è univoco, l'output sarà di più righe:
+Se il numero del treno non è univoco, l'output sarà di più righe nello stesso formato:
 http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/88  
 88 - VERONA PORTA NUOVA|88-S02430  
 88 - BRESCIA|88-N00201
@@ -89,7 +89,7 @@ restituisce il codice numerico della regione (vedi elenco: https://github.com/sa
 
 - - -
 
-**Dettagli stazione**, tra cui le coordinate: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/IDStazione/CodiceRegione (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/S00462/3 - S00462=Asti, 3=Piemonte)  
+**Dettagli stazione**, tra cui le coordinate: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/IDStazione/CodiceRegione (occorre passare il codice regione ottenuto chiamando l'API precedente - esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/S00462/3 - S00462=Asti, 3=Piemonte)
 output: JSON
 
 - - -
