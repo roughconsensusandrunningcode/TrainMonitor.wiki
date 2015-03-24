@@ -76,7 +76,7 @@ TALAMONE|S08002
 TAORMINA|S12317  
 ... 
 
-http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaStazione/**STRINGA** informazioni di *autocompletaStazione* in formato JSON
+http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaStazione/STRINGA informazioni di *autocompletaStazione* in formato JSON
 
 **Trovare la regione di appartenenza di una stazione**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/regione/IDStazione
 restituisce il codice numerico della regione (vedi elenco: https://github.com/sabas/trenitalia/blob/master/regioni.tsv)
