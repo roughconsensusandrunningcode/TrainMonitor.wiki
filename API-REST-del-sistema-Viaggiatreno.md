@@ -53,6 +53,8 @@ Output: JSON
 
 Gli ID delle stazioni vanno specificati senza il prefisso S e gli 0 iniziali (228 anziché S00228) e l'orario desiderato di partenza va indicato in formato YYYY-MM-DDTHH:MM:SS (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/soluzioniViaggioNew/228/458/2015-01-26T00:00:00)
 
+- - -
+
 **Ricavare la stazione di partenza dal numero treno**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/numeroTreno  
 Output: stringa  
 esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/4600 restituisce una riga  
@@ -62,6 +64,8 @@ Se il numero del treno non è univoco, l'output sarà di più righe:
 http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/88  
 88 - VERONA PORTA NUOVA|88-S02430  
 88 - BRESCIA|88-N00201
+
+- - -
 
 **Elenco stazioni**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/autocompletaStazione/STRINGA
 
@@ -76,12 +80,18 @@ TALAMONE|S08002
 TAORMINA|S12317  
 ... 
 
-http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaStazione/STRINGA informazioni di *autocompletaStazione* in formato JSON
+http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaStazione/STRINGA restituisce le informazioni di *autocompletaStazione* arricchite e in formato JSON
+
+- - -
 
 **Trovare la regione di appartenenza di una stazione**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/regione/IDStazione
 restituisce il codice numerico della regione (vedi elenco: https://github.com/sabas/trenitalia/blob/master/regioni.tsv)
 
+- - -
+
 **Dettagli stazione**, tra cui le coordinate: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/IDStazione/CodiceRegione (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/S00462/3 - S00462=Asti, 3=Piemonte)  
 output: JSON
+
+- - -
 
 Per altre funzioni, vedi https://github.com/sabas/trenitalia e https://github.com/Razorphyn/Informazioni-Treni-Italiani
