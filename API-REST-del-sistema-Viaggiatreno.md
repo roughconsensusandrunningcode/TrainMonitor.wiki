@@ -18,6 +18,8 @@ Campi principali (gli orari sono espressi in timestamp UNIX con millisecondi e a
    * *orarioPartenza* e *orarioArrivo*: orari programmati di partenza da *origine* e arrivo a *destinazione* in timestamp
    * *compOrarioArrivo* e *compOrarioPartenza*: orari programmati di partenza da *origine* e arrivo a *destinazione* in formato HH:MM
    * *compRitardo* e *compRitardoAndamento*: descrizione testuale del ritardo in varie lingue
+   * *oraUltimoRilevamento* e *stazioneUltimoRilevamento*: orario in timestamp e nome della stazione dell'ultimo rilevamento, valgono rispettivamente *null* e "--" se il treno non è ancora partito oppure è stato soppresso
+   * *origineEstera*, *destinazioneEstera*, *oraPartenzaEstera*, *oraArrivoEstera*: valorizzati solo per treni internazionali
    * *tipoTreno* e *provvedimento* codificano lo stato del treno:
       * *tipoTreno* vale 'PG' e *provvedimento* vale 0: treno regolare
       * *tipoTreno* vale 'ST' e *provvedimento* vale 1: treno soppresso (in questo caso l'array *fermate* ha lunghezza 0)
@@ -37,9 +39,6 @@ Campi principali (gli orari sono espressi in timestamp UNIX con millisecondi e a
          * 3 fermata soppressa (se *tipoTreno* in ('PP', 'SI', 'SF'))
          * 0 Dato non disponibile (*arrivoReale* e/o *partenzaReale* valgono *null*, può essere perché il treno è ancora in viaggio e deve ancora arrivare nella fermata oppure perché il dato non è stato rilevato)
       * *partenzaTeoricaZero* e *arrivoTeoricoZero*: da approfondire
-      * *oraUltimoRilevamento* e *stazioneUltimoRilevamento*: orario in timestamp e nome della stazione dell'ultimo rilevamento, valgono rispettivamente *null* e "--" se il treno non è ancora partito oppure è stato soppresso
-      * *origineEstera*, *destinazioneEstera*, *oraPartenzaEstera*, *oraArrivoEstera*: valorizzati solo per treni internazionali
-
 
 http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/IDStazionePartenza/numeroTreno (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/S04203/2544)
 
