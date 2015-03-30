@@ -1,3 +1,5 @@
+N.B. Queste note sono frutto di ricerca personale e non di fonti FS. Non se ne garantisce la completezza e la validità nel tempo.
+
 Le API sono accessibili all'URL http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/NOMEFUNZIONE/PARAMETRI... (metodo HTTP *GET*)
 
 Informazioni sull'andamento del treno
