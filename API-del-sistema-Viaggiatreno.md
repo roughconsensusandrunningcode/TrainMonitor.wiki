@@ -42,6 +42,8 @@ Campi principali (gli orari sono espressi in timestamp UNIX con millisecondi e a
          * 0 Dato non disponibile (*arrivoReale* e/o *partenzaReale* valgono *null*, può essere perché il treno è ancora in viaggio e deve ancora arrivare nella fermata oppure perché il dato non è stato rilevato)
       * *partenzaTeoricaZero* e *arrivoTeoricoZero*: da approfondire
 
+Esempio d'uso: https://github.com/bluviolin/TrainMonitor/blob/master/demo-trainstatus.py
+
 http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/IDStazionePartenza/numeroTreno (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/S04203/2544)
 
 Output JSON simile all'array *fermate* visto sopra
