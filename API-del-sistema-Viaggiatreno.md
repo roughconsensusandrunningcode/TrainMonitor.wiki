@@ -32,7 +32,7 @@ Campi principali (gli orari sono espressi in timestamp UNIX con millisecondi e a
       * *tipoFermata*: 'P' (stazione di origine), 'A' (stazione di destinazione), 'F' (fermata intermedia)
       * *ritardoArrivo* e *ritardoPartenza*: ritardo in minuti di arrivo e partenza alla stazione, in minuti interi
       * *ritardo*: ritardo in partenza (se *tipoFermata*=='P') e di arrivo altrimenti, in minuti interi
-      * *arrivoReale* e *partenzaReale*: orari effettivi di arrivo e partenza nella stazione, in timestamp
+      * *arrivoReale* e *partenzaReale*: orari effettivi di partenza e arrivo nella stazione, in timestamp
       * *partenza_teorica* e *arrivo_teorico*: orari teorici di arrivo e partenza nella stazione, in timestamp - sono presenti dal 12 marzo 2015
       * *programmata*: orario programmato di partenza (se *tipoFermata*=='P') e di arrivo altrimenti, in timestamp
       * *programmataZero*: di solito vale *null*, è valorizzato in caso di orario riprogrammato
