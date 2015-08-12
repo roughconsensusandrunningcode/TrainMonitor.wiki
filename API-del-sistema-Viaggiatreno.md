@@ -92,9 +92,10 @@ restituisce il codice numerico della regione (vedi elenco: https://github.com/sa
 
 - - -
 
-**Dettagli stazione**, tra cui le coordinate: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/IDStazione/CodiceRegione (occorre passare il codice regione ottenuto chiamando l'API precedente - esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/S00462/3 - S00462=Asti, 3=Piemonte)
+**Dettagli stazione**, tra cui le coordinate geografiche: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/IDStazione/CodiceRegione (occorre passare il codice regione ottenuto chiamando l'API precedente - esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/S00462/3 - S00462=Asti, 3=Piemonte)
 output: JSON
 
+In questo gist https://gist.github.com/bluviolin/b73a5166085ad2a4df9e ho messo un dump completo dei dati delle stazioni in formati csv e geojson
 - - -
 
 Per la descrizione di altre funzioni, vedi https://github.com/sabas/trenitalia e https://github.com/Razorphyn/Informazioni-Treni-Italiani
