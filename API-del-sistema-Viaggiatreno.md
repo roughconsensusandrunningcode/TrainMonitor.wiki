@@ -38,6 +38,7 @@ Campi principali (gli orari sono espressi in timestamp UNIX con millisecondi e a
       * *programmataZero*: di solito vale *null*, è valorizzato in caso di orario riprogrammato
       * *actualFermataType*:
          * 1 fermata regolare
+         * 2 fermata non prevista
          * 3 fermata soppressa (se *tipoTreno* in ('PP', 'SI', 'SF'))
          * 0 Dato non disponibile (*arrivoReale* e/o *partenzaReale* valgono *null*, può essere perché il treno è ancora in viaggio e deve ancora arrivare nella fermata oppure perché il dato non è stato rilevato)
       * *partenzaTeoricaZero* e *arrivoTeoricoZero*: da approfondire
