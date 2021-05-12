@@ -4,11 +4,12 @@ Le API sono accessibili all'URL http://www.viaggiatreno.it/viaggiatrenonew/reste
 
 Informazioni sull'andamento del treno
 -------------------------------------
-
-http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/andamentoTreno/IDStazionePartenza/numeroTreno
-(esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/andamentoTreno/S00228/4640)
+_modificato il 21/05/2021_
+http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/andamentoTreno/IDStazionePartenza/numeroTreno/timestamp
+(esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/andamentoTreno/S04203/2102/1620770400000)
 
 Specificare la stazione di partenza è necessario perché, contrariamente a quanto si potrebbe pensare, il numero del treno non è univoco (ad esempio, con riferimento all'orario valido dal 15 dicembre 2015, il numero **88** identifica sia un regionale Brescia-Iseo sia un Eurocity Verona-Brennero-Monaco).
+Il timestamp da indicare, in millisecondi, è quello della mezzanotte della data odierna, può essere ottenuto insieme all'ID della stazione di partenza usando l'API *cercaNumeroTrenoTrenoAutocomplete* oppure calcolato direttamente.
 
 Il dato è disponibile solo per la giornata in corso (ciò signfica che non è possibile monitorare per intero il percorso dei treni notturni che viaggiano a cavallo della mezzanotte).
 
@@ -46,7 +47,7 @@ Campi principali (gli orari sono espressi in timestamp UNIX con millisecondi e a
 
 Esempio d'uso: https://github.com/bluviolin/TrainMonitor/blob/master/demo-trainstatus.py
 
-http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/IDStazionePartenza/numeroTreno (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/S04203/2544)
+http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/IDStazionePartenza/numeroTreno/timestamp (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/S04203/2102/1620770400000)
 
 Output JSON simile all'array *fermate* visto sopra
 
