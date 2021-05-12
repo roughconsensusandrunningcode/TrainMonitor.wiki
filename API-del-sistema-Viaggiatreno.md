@@ -60,10 +60,13 @@ Gli ID delle stazioni vanno specificati senza il prefisso S e gli 0 iniziali (22
 
 - - -
 
-**Ricavare la stazione di partenza dal numero del treno**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/numeroTreno  
+**Ricavare la stazione di partenza dal numero del treno**: 
+_modificato il 12/05/2021_
+
+http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/numeroTreno  
 Output: stringa di una o più righe
-esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/4600 restituisce una riga  
-**4600 - ASTI|4600-S00462** (4600 è il numero del treno, ASTI è il nome della stazione di partenza, S00462 il codice stazione da usare nelle chiamate ad *andamentoTreno* e alle altre API
+esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/2102 restituisce una riga  
+**2102 - NOVI LIGURE|2102-S04203-1620770400000** (2102 è il numero del treno, NOVI LIGURE è il nome della stazione di partenza, S04203 il codice stazione da usare nelle chiamate ad *andamentoTreno* e alle altre API, 1620770400000 è il timestamp della mezzanotte della data odierna, anch'esso da usare nelle chiamate alle API
 
 Se il numero del treno non è univoco, l'output sarà di più righe nello stesso formato:
 http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/88  
