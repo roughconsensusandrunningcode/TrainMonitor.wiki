@@ -8,7 +8,7 @@ _modificato il 21/05/2021_
 http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/andamentoTreno/IDStazionePartenza/numeroTreno/timestamp
 (esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/andamentoTreno/S04203/2102/1651788000000)
 
-Specificare la stazione di partenza è necessario perché, contrariamente a quanto si potrebbe pensare, il numero del treno non è univoco (ad esempio, con riferimento all'orario valido dal 15 dicembre 2015, il numero **88** identifica sia un regionale Brescia-Iseo sia un Eurocity Verona-Brennero-Monaco).
+Specificare la stazione di partenza è necessario perché, contrariamente a quanto si potrebbe pensare, il numero del treno non è univoco (ad esempio, con riferimento all'orario valido a maggio 2022, il numero **2107** identifica sia un regionale Torino-Novi Ligure sia un Milano-Como).
 Il timestamp da indicare, in millisecondi, è quello della mezzanotte della data odierna, può essere ottenuto insieme all'ID della stazione di partenza usando l'API *cercaNumeroTrenoTrenoAutocomplete* oppure calcolato direttamente.
 
 Il dato è disponibile solo per la giornata in corso (ciò signfica che non è possibile monitorare per intero il percorso dei treni notturni che viaggiano a cavallo della mezzanotte).
@@ -62,7 +62,7 @@ Gli ID delle stazioni vanno specificati senza il prefisso S e gli 0 iniziali (22
 - - -
 
 **Ricavare la stazione di partenza dal numero del treno**: 
-_modificato il 12/05/2021_
+_modificato il 06/05/2022_
 
 http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/numeroTreno  
 Output: stringa di una o più righe
@@ -70,9 +70,9 @@ esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/cercaNume
 **2102 - NOVI LIGURE|2102-S04203-1620770400000** (2102 è il numero del treno, NOVI LIGURE è il nome della stazione di partenza, S04203 il codice stazione da usare nelle chiamate ad *andamentoTreno* e alle altre API, 1620770400000 è il timestamp della mezzanotte della data odierna, anch'esso da usare nelle chiamate alle API
 
 Se il numero del treno non è univoco, l'output sarà di più righe nello stesso formato:
-http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/88  
-88 - VERONA PORTA NUOVA|88-S02430  
-88 - BRESCIA|88-N00201
+http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/2107  
+2107 - TORINO PORTA NUOVA|2107-S00219-1651788000000
+2107 - MILANO NORD CADORNA|2107-N00001-1651788000000
 
 - - -
 
