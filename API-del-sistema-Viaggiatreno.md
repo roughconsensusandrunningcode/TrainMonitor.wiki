@@ -1,12 +1,12 @@
 N.B. Queste note sono frutto di ricerca personale e non di fonti FS. Non se ne garantisce la completezza e la validità nel tempo.
 
-Le API sono accessibili all'URL http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/NOMEFUNZIONE/PARAMETRI... (metodo HTTP *GET*)
+Le API sono accessibili all'URL http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/NOMEFUNZIONE/PARAMETRI... (metodo HTTP *GET*)
 
 Informazioni sull'andamento del treno
 -------------------------------------
 _modificato il 21/05/2021_
-http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/andamentoTreno/IDStazionePartenza/numeroTreno/timestamp
-(esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/andamentoTreno/S04203/2102/1620770400000)
+http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/andamentoTreno/IDStazionePartenza/numeroTreno/timestamp
+(esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/andamentoTreno/S04203/2102/1620770400000)
 
 Specificare la stazione di partenza è necessario perché, contrariamente a quanto si potrebbe pensare, il numero del treno non è univoco (ad esempio, con riferimento all'orario valido dal 15 dicembre 2015, il numero **88** identifica sia un regionale Brescia-Iseo sia un Eurocity Verona-Brennero-Monaco).
 Il timestamp da indicare, in millisecondi, è quello della mezzanotte della data odierna, può essere ottenuto insieme all'ID della stazione di partenza usando l'API *cercaNumeroTrenoTrenoAutocomplete* oppure calcolato direttamente.
@@ -47,38 +47,38 @@ Campi principali (gli orari sono espressi in timestamp UNIX con millisecondi e a
 
 Esempio d'uso: https://github.com/bluviolin/TrainMonitor/blob/master/demo-trainstatus.py
 
-http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/IDStazionePartenza/numeroTreno/timestamp (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/tratteCanvas/S04203/2102/1620770400000)
+http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/tratteCanvas/IDStazionePartenza/numeroTreno/timestamp (esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/tratteCanvas/S04203/2102/1620770400000)
 
 Output JSON simile all'array *fermate* visto sopra
 
 Altre API
 ---------
-**Ricerca delle soluzioni di viaggio tra due stazioni**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/soluzioniViaggioNew/IDStazionePartenza/IDStazioneArrivo/data-ora
+**Ricerca delle soluzioni di viaggio tra due stazioni**: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/soluzioniViaggioNew/IDStazionePartenza/IDStazioneArrivo/data-ora
 
 Output: JSON
 
-Gli ID delle stazioni vanno specificati senza il prefisso S e gli 0 iniziali (228 anziché S00228) e l'orario desiderato di partenza va indicato in formato YYYY-MM-DDTHH:MM:SS (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/soluzioniViaggioNew/228/458/2015-01-26T00:00:00)
+Gli ID delle stazioni vanno specificati senza il prefisso S e gli 0 iniziali (228 anziché S00228) e l'orario desiderato di partenza va indicato in formato YYYY-MM-DDTHH:MM:SS (esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/soluzioniViaggioNew/228/458/2015-01-26T00:00:00)
 
 - - -
 
 **Ricavare la stazione di partenza dal numero del treno**: 
 _modificato il 12/05/2021_
 
-http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/numeroTreno  
+http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/numeroTreno  
 Output: stringa di una o più righe
-esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/2102 restituisce una riga  
+esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/2102 restituisce una riga  
 **2102 - NOVI LIGURE|2102-S04203-1620770400000** (2102 è il numero del treno, NOVI LIGURE è il nome della stazione di partenza, S04203 il codice stazione da usare nelle chiamate ad *andamentoTreno* e alle altre API, 1620770400000 è il timestamp della mezzanotte della data odierna, anch'esso da usare nelle chiamate alle API
 
 Se il numero del treno non è univoco, l'output sarà di più righe nello stesso formato:
-http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/88  
+http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/cercaNumeroTrenoTrenoAutocomplete/88  
 88 - VERONA PORTA NUOVA|88-S02430  
 88 - BRESCIA|88-N00201
 
 - - -
 
-**Elenco stazioni**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/autocompletaStazione/STRINGA
+**Elenco stazioni**: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/autocompletaStazione/STRINGA
 
-Restituisce l'elenco delle stazioni che iniziano con **STRINGA**, formato **NOME STAZIONE|CODICE** (esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/autocompletaStazione/T restituisce tutte le stazioni che iniziano per **T**, per prime le più importanti e le altre in ordine alfabetico)  
+Restituisce l'elenco delle stazioni che iniziano con **STRINGA**, formato **NOME STAZIONE|CODICE** (esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/autocompletaStazione/T restituisce tutte le stazioni che iniziano per **T**, per prime le più importanti e le altre in ordine alfabetico)  
 esempio output:  
 TORINO P.NUOVA|S00219  
 TAGGIA ARMA|S04506  
@@ -89,16 +89,16 @@ TALAMONE|S08002
 TAORMINA|S12317  
 ... 
 
-http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/cercaStazione/STRINGA restituisce le informazioni di *autocompletaStazione* arricchite e in formato JSON
+http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/cercaStazione/STRINGA restituisce le informazioni di *autocompletaStazione* arricchite e in formato JSON
 
 - - -
 
-**Trovare la regione di appartenenza di una stazione**: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/regione/IDStazione
+**Trovare la regione di appartenenza di una stazione**: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/regione/IDStazione
 restituisce il codice numerico della regione (vedi elenco: https://github.com/sabas/trenitalia/blob/master/regioni.tsv)
 
 - - -
 
-**Dettagli stazione**, tra cui le coordinate geografiche: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/IDStazione/CodiceRegione (occorre passare il codice regione ottenuto chiamando l'API precedente - esempio: http://www.viaggiatreno.it/viaggiatrenonew/resteasy/viaggiatreno/dettaglioStazione/S00462/3 - S00462=Asti, 3=Piemonte)
+**Dettagli stazione**, tra cui le coordinate geografiche: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/dettaglioStazione/IDStazione/CodiceRegione (occorre passare il codice regione ottenuto chiamando l'API precedente - esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/dettaglioStazione/S00462/3 - S00462=Asti, 3=Piemonte)
 output: JSON
 
 In questo gist https://gist.github.com/bluviolin/b73a5166085ad2a4df9e ho messo un dump completo dei dati delle stazioni in formati csv e geojson
