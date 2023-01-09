@@ -4,7 +4,7 @@ Le API sono accessibili all'URL http://www.viaggiatreno.it/infomobilita/resteasy
 
 Informazioni sull'andamento del treno
 -------------------------------------
-_modificato il 21/05/2021_
+_modificato il 21/05/2022_
 http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/andamentoTreno/IDStazionePartenza/numeroTreno/timestamp
 (esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/andamentoTreno/S04203/2102/1651788000000)
 
@@ -45,7 +45,7 @@ Campi principali (gli orari sono espressi in timestamp UNIX con millisecondi e a
          * 0 Dato non disponibile (*arrivoReale* e/o *partenzaReale* valgono *null*, può essere perché il treno è ancora in viaggio e deve ancora arrivare nella fermata oppure perché il dato non è stato rilevato)
       * *partenzaTeoricaZero* e *arrivoTeoricoZero*: da approfondire
 
-Esempio d'uso: https://github.com/bluviolin/TrainMonitor/blob/master/demo-trainstatus.py
+Esempio d'uso: https://github.com/roughconsensusandrunningcode/TrainMonitor/blob/master/demo-trainstatus.py
 
 http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/tratteCanvas/IDStazionePartenza/numeroTreno/timestamp (esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/tratteCanvas/S04203/2102/1620770400000)
 
@@ -101,7 +101,7 @@ restituisce il codice numerico della regione (vedi elenco: https://github.com/sa
 **Dettagli stazione**, tra cui le coordinate geografiche: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/dettaglioStazione/IDStazione/CodiceRegione (occorre passare il codice regione ottenuto chiamando l'API precedente - esempio: http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno/dettaglioStazione/S00462/3 - S00462=Asti, 3=Piemonte)
 output: JSON
 
-In questo gist https://gist.github.com/bluviolin/b73a5166085ad2a4df9e ho messo un dump completo dei dati delle stazioni in formati csv e geojson
+In questo gist https://gist.github.com/roughconsensusandrunningcode/b73a5166085ad2a4df9e ho messo un dump completo dei dati delle stazioni in formati csv e geojson
 - - -
 
 Per la descrizione di altre funzioni, vedi https://github.com/sabas/trenitalia e https://github.com/Razorphyn/Informazioni-Treni-Italiani
