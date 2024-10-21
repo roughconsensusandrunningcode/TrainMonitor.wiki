@@ -1,7 +1,7 @@
 
 # Documentazione API FS
 
-le api qua documentate si riferiscono al ENDPOINT http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno
+le api qua documentate si riferiscono all'ENDPOINT  `http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno`
 
 link alle sezioni:
 - [cerca stazione](#cerca-stazione)
@@ -790,7 +790,7 @@ link alle sezioni:
 
     - ### GET `/soluzioniViaggioNew/{int:idStazionePartenza}/{int:idStazioneArrivo}/{string:dateTime}`
 
-        Ricerca delle soluzioni di viaggio tra due stazioni
+        Ricerca delle soluzioni di viaggio tra due stazioni DISMESSO dal 01/01/2024, sostituito con quello presente su lefrecce.it
 
         > __NB:__
         >- il campo `idStazione` come avete notato è in formato int, cosa alquanto strana visto che di solito sono del tipo __`S00123`__, ma in questo caso il carattere iniziale va tolto (S) come anche tutte le cifre nulle (0) prima della prima cifra non nulla (!= 0) `S00123` -> `123`
